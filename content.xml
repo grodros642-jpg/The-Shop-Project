@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260528163028PGL784</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026052816302845KF8R</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>The Shop Project</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Let&apos;s Become a Shoper!</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Gloria Rodriguez Rosado</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Descripción por completar</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779977456192</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mppj9s29-ddzl5vkue</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mppj9s29-ddzl5vkue</odePageId>
+      <odeBlockId>block-1779899312874-h0rmsqrpi</odeBlockId>
+      <blockName>Empezamos</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mppj9s29-ddzl5vkue</odePageId>
+          <odeBlockId>block-1779899312874-h0rmsqrpi</odeBlockId>
+          <odeIdeviceId>idevice-1779899312872-22drmrsl0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>🌟 Welcome to the Grand Opening of "OUR SHOP"! 🌟</strong></p>
+<p><br /></p>
+<p>¡Hola, superlíderes de 4º de Primaria! 👋</p>
+<p>¿Alguna vez has soñado con dirigir tu propia tienda, ser un comerciante de éxito o saber defenderte en inglés cuando viajas? ¡Este es tu momento! Nos vamos a convertir en auténticos Shopkeepers (vendedores) y Customers (clientes).</p>
+<p>🚀 Nuestro Gran Reto Final: ¡El Mural de las Tiendas!<br />A lo largo de este proyecto, vamos a construir entre todos un gran mercado digital en Padlet. Cada uno de vosotros elegirá su tienda favorita, subirá una foto increíble, le pondrá precios a los productos y escribirá los diálogos para venderlos. ¡Será nuestro propio centro comercial en internet!</p>
+<p>🛒 ¿Qué tiendas vamos a descubrir en nuestra aventura?<br /></p>
+<p>Para que nuestro proyecto sea el más completo, realizaremos misiones especiales para dominar el vocabulario de estos 8 lugares geniales:</p>
+<p>🍞 Baker’s: ¡Para los amantes del pan crujiente y los pasteles!<br />📚 Bookshop: El rincón de las historias y los libros más divertidos.<br />☕ Café: Donde pedir un delicioso batido o un chocolate caliente.<br />👕 Clothes shop: ¡Para ir a la última moda!<br />🏢 Department store: Un gran almacén con escaleras mecánicas donde hay de todo.<br />🍓 Greengrocer’s: ¡Frutas y verduras llenas de color y vitaminas!<br />📰 Newsagent’s: Para comprar tus revistas, cómics y periódicos favoritos.<br />🛒 Supermarket: ¡Llenamos el carro de la compra con todo lo necesario!<br />💰 La Fórmula Mágica del Dinero<br />Además, nos convertiremos en genios de los precios usando la fórmula mágica para preguntar ¿Cuánto cuesta?:</p>
+<p>Usaremos “How much is it?” si preguntamos por una sola cosa (ej: a book 📘).<br />Usaremos “How much are they?” si preguntamos por varias cosas (ej: the bananas 🍌).</p>
+<p>🔒 ¡Tu seguridad es lo primero!<br />Como vamos a usar internet y la herramienta Padlet para publicar vuestro talento, aprenderemos a ser superciudadanos digitales. Descubriremos cómo proteger nuestros datos personales y cómo crear un espacio seguro y respetuoso para todos. ¡Nuestra huella digital va a ser impecable!</p>
+<p>🎯 Are you ready? Prepara tu monedero virtual, abre bien los ojos y... ¡que comience la aventura de "Our Shop"! 🎬👇 (Haz clic en la siguiente página del menú de la izquierda para ver nuestra línea temporal).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779899312872-22drmrsl0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>🌟 Welcome to the Grand Opening of \"OUR SHOP\"! 🌟</strong></p>\n<p><br /></p>\n<p>¡Hola, superlíderes de 4º de Primaria! 👋</p>\n<p>¿Alguna vez has soñado con dirigir tu propia tienda, ser un comerciante de éxito o saber defenderte en inglés cuando viajas? ¡Este es tu momento! Nos vamos a convertir en auténticos Shopkeepers (vendedores) y Customers (clientes).</p>\n<p>🚀 Nuestro Gran Reto Final: ¡El Mural de las Tiendas!<br />A lo largo de este proyecto, vamos a construir entre todos un gran mercado digital en Padlet. Cada uno de vosotros elegirá su tienda favorita, subirá una foto increíble, le pondrá precios a los productos y escribirá los diálogos para venderlos. ¡Será nuestro propio centro comercial en internet!</p>\n<p>🛒 ¿Qué tiendas vamos a descubrir en nuestra aventura?<br /></p>\n<p>Para que nuestro proyecto sea el más completo, realizaremos misiones especiales para dominar el vocabulario de estos 8 lugares geniales:</p>\n<p>🍞 Baker’s: ¡Para los amantes del pan crujiente y los pasteles!<br />📚 Bookshop: El rincón de las historias y los libros más divertidos.<br />☕ Café: Donde pedir un delicioso batido o un chocolate caliente.<br />👕 Clothes shop: ¡Para ir a la última moda!<br />🏢 Department store: Un gran almacén con escaleras mecánicas donde hay de todo.<br />🍓 Greengrocer’s: ¡Frutas y verduras llenas de color y vitaminas!<br />📰 Newsagent’s: Para comprar tus revistas, cómics y periódicos favoritos.<br />🛒 Supermarket: ¡Llenamos el carro de la compra con todo lo necesario!<br />💰 La Fórmula Mágica del Dinero<br />Además, nos convertiremos en genios de los precios usando la fórmula mágica para preguntar ¿Cuánto cuesta?:</p>\n<p>Usaremos “How much is it?” si preguntamos por una sola cosa (ej: a book 📘).<br />Usaremos “How much are they?” si preguntamos por varias cosas (ej: the bananas 🍌).</p>\n<p>🔒 ¡Tu seguridad es lo primero!<br />Como vamos a usar internet y la herramienta Padlet para publicar vuestro talento, aprenderemos a ser superciudadanos digitales. Descubriremos cómo proteger nuestros datos personales y cómo crear un espacio seguro y respetuoso para todos. ¡Nuestra huella digital va a ser impecable!</p>\n<p>🎯 Are you ready? Prepara tu monedero virtual, abre bien los ojos y... ¡que comience la aventura de \"Our Shop\"! 🎬👇 (Haz clic en la siguiente página del menú de la izquierda para ver nuestra línea temporal).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mppj9s29-ddzl5vkue</odePageId>
+      <odeBlockId>block-1779899477880-36fxct6fi</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mppj9s29-ddzl5vkue</odePageId>
+          <odeBlockId>block-1779899477880-36fxct6fi</odeBlockId>
+          <odeIdeviceId>idevice-1779899477878-q8kr310vk</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1779899477878-q8kr310vk" title="" href="{{context_path}}/content/resources/8-CONSEJOS-PARA-EXPONER-LOS-PRODUCTOS-EN-TU-FRUTERÍA.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/8-CONSEJOS-PARA-EXPONER-LOS-PRODUCTOS-EN-TU-FRUTERÍA.webp" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1779899477878-q8kr310vk" title="" href="{{context_path}}/content/resources/photo2jpg.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/photo2jpg.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_2" class="imageContainer"> <a idevice-id="idevice-1779899477878-q8kr310vk" title="" href="{{context_path}}/content/resources/enjoy-retro-clothing-truro-20-scaled.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/enjoy-retro-clothing-truro-20-scaled.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779899477878-q8kr310vk","img_0":{"img":"{{context_path}}/content/resources/8-CONSEJOS-PARA-EXPONER-LOS-PRODUCTOS-EN-TU-FRUTERÍA.webp","thumbnail":"{{context_path}}/content/resources/8-CONSEJOS-PARA-EXPONER-LOS-PRODUCTOS-EN-TU-FRUTERÍA.webp","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/photo2jpg.jpg","thumbnail":"{{context_path}}/content/resources/photo2jpg.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_2":{"img":"{{context_path}}/content/resources/enjoy-retro-clothing-truro-20-scaled.jpg","thumbnail":"{{context_path}}/content/resources/enjoy-retro-clothing-truro-20-scaled.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779975927868-gy0ugpktb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779975927868-gy0ugpktb</odePageId>
+      <odeBlockId>block-1779977513067-whtcs3zf4</odeBlockId>
+      <blockName>Seguridad Digital</blockName>
+      <iconName>english</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779975927868-gy0ugpktb</odePageId>
+          <odeBlockId>block-1779977513067-whtcs3zf4</odeBlockId>
+          <odeIdeviceId>idevice-1779977513066-n7jljukip</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/INFOGRAFÍA. GLORIA RODRÍGUEZ ROSADO.jpg" width="800" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779977513066-n7jljukip","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/INFOGRAFÍA. GLORIA RODRÍGUEZ ROSADO.jpg\" width=\"800\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mppj9s2c-vbtbruv01</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Task: Padlet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mppj9s2c-vbtbruv01</odePageId>
+      <odeBlockId>block-1779977598279-rdybedzzl</odeBlockId>
+      <blockName>Producto final</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mppj9s2c-vbtbruv01</odePageId>
+          <odeBlockId>block-1779977598279-rdybedzzl</odeBlockId>
+          <odeIdeviceId>idevice-1779977598278-cq0i5nmj1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Padlet.jpg" width="1571" height="914" alt="" /></p>
+<p>Esta es una captura de pantalla de mi Padlet donde os explico como vamos a proceder.</p>
+<p></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779977598278-cq0i5nmj1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Padlet.jpg\" width=\"1571\" height=\"914\" alt=\"\" /></p>\n<p>Esta es una captura de pantalla de mi Padlet donde os explico como vamos a proceder.</p>\n<p></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mppj9s2c-vbtbruv01</odePageId>
+      <odeBlockId>block-1779978436733-var38grp0</odeBlockId>
+      <blockName>Curación</blockName>
+      <iconName>play</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mppj9s2c-vbtbruv01</odePageId>
+          <odeBlockId>block-1779978436733-var38grp0</odeBlockId>
+          <odeIdeviceId>idevice-1779978436731-1llsfxv19</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/curación.jpg" width="1531" height="998" alt="" /></p>
+<p>Curación de nuestro proyecto</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779978436731-1llsfxv19","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/curación.jpg\" width=\"1531\" height=\"998\" alt=\"\" /></p>\n<p>Curación de nuestro proyecto</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779975976495-2136a0p41</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Plan de trabajo</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Plan de trabajo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779975976495-2136a0p41</odePageId>
+      <odeBlockId>block-1779978292426-q7vmgcrv0</odeBlockId>
+      <blockName>Plan de Trabajo</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779975976495-2136a0p41</odePageId>
+          <odeBlockId>block-1779978292426-q7vmgcrv0</odeBlockId>
+          <odeIdeviceId>idevice-1779978292424-8ofw7cw17</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><embed width="100%" height="50" src="{{context_path}}/content/resources/Linea  Temporal (1).pdf" type="application/pdf"></embed></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779978292424-8ofw7cw17","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><embed width=\"100%\" height=\"50\" src=\"{{context_path}}/content/resources/Linea  Temporal (1).pdf\" type=\"application/pdf\"></embed></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779975989263-6jty85jh7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779975989263-6jty85jh7</odePageId>
+      <odeBlockId>block-1779977976726-vranfot0c</odeBlockId>
+      <blockName>¿Qué vamos a evaluar?</blockName>
+      <iconName>music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779975989263-6jty85jh7</odePageId>
+          <odeBlockId>block-1779977976726-vranfot0c</odeBlockId>
+          <odeIdeviceId>idevice-1779977976724-ao1vir14m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Mi Diana de Autoevaluación.jpg" width="1414" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779977976724-ao1vir14m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Mi Diana de Autoevaluación.jpg\" width=\"1414\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mppj9s2b-24kgddnxk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía Didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mppj9s2b-24kgddnxk</odePageId>
+      <odeBlockId>block-1779977822458-rqa3q99xk</odeBlockId>
+      <blockName>Guía didáctica</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mppj9s2b-24kgddnxk</odePageId>
+          <odeBlockId>block-1779977822458-rqa3q99xk</odeBlockId>
+          <odeIdeviceId>idevice-1779977822457-9zcq2yjl3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><embed width="100%" height="50" src="{{context_path}}/content/resources/6.1. Asociamos tareas a Criterios de evaluación.pdf" type="application/pdf"></embed></p>
+<p>Aquí tenéis las distintas tareas asociadas a los criterios de evaluación.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779977822457-9zcq2yjl3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><embed width=\"100%\" height=\"50\" src=\"{{context_path}}/content/resources/6.1. Asociamos tareas a Criterios de evaluación.pdf\" type=\"application/pdf\"></embed></p>\n<p>Aquí tenéis las distintas tareas asociadas a los criterios de evaluación.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mppj9s2d-8vjpqkvw7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mppj9s2d-8vjpqkvw7</odePageId>
+      <odeBlockId>block-1779977423532-6gpwhqxmn</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mppj9s2d-8vjpqkvw7</odePageId>
+          <odeBlockId>block-1779977423532-6gpwhqxmn</odeBlockId>
+          <odeIdeviceId>idevice-1779977423530-ffw9fnr1m</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">The Shop Project</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Gloria Rodriguez Rosado</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
